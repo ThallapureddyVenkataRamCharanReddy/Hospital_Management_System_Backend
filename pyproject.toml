@@ -1,0 +1,28 @@
+[project]
+name = "hospital-management-system-uvicorn"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "ThallapureddyVenkataRamCharanReddy", email = "tvenkataramcharanreddy@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "alembic>=1.20.1",
+    "fastapi[standard]>=0.168.0",
+    "psycopg[binary]>=3.3.10",
+    "pwdlib[argon2]>=0.4.2",
+    "pydantic[email]>=2.14.4",
+    "pydantic-settings>=2.16.4",
+    "pyjwt>=2.15.1",
+    "sqlalchemy>=2.1.10",
+    "uvicorn[standard]>=0.56.0",
+    "python-multipart>=0.0.34",
+]
+
+[project.scripts]
+hospital-management-system-uvicorn = "hospital_management_system_uvicorn:main"
+
+[build-system]
+requires = ["uv_build>=0.13.15,<0.14.0"]
+build-backend = "uv_build"
